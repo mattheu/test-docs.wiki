@@ -1,6 +1,6 @@
 Test
 
 * [Home](https://github.com/mattheu/test-docs/wiki)
-* Test
-    * [Sub Page](https://github.com/mattheu/test-docs/wiki/Development)
-    * [Sub Page](https://github.com/mattheu/test-docs/wiki/Hosting)
+* Technical Documentation
+    * [Development](https://github.com/mattheu/test-docs/wiki/Development)
+    * [Hosting](https://github.com/mattheu/test-docs/wiki/Hosting)
