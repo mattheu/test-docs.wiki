@@ -1,16 +1,4 @@
-# Test Sub Page
-
-## Team
-
-Keep this up to date.
-
-* Project owned by EMEA Squad 1.
-* Key client stakeholders & roles
-* Others e.g. design partner
-
-## Development
-
-### Prerequisites
+## Prerequisites
 
 Please ensure that you have the following development dependencies installed on your machine before continuing:
 
@@ -18,7 +6,7 @@ Please ensure that you have the following development dependencies installed on 
 - [Docker](https://www.docker.com/products/docker-desktop)(Version 2.1+)
 - [Node](https://nodejs.org/en/download/) - If you're using NVM to manage node versions, run `nvm install` to use the correct one, or manually check the required version.
 
-### Getting started
+## Getting started
 
 ```shell
 git clone ...
@@ -29,7 +17,7 @@ composer server start
 
 View your local site at [.altis.dev](#).
 
-#### Importing database from staging.
+### Importing database from staging.
 
 Download a copy of the database from the staging site, extract into project directory.
 
@@ -42,38 +30,22 @@ composer server cli -- cache flush
 wp elasticpress sync --setup --yes
 ```
 
-### Building Assets
+## Building Assets
 
 - `npm run build` Build assets
 
-### Linting
+## Linting
 
 - `npm run lint`: Run all checks
 
-## Hosting overview.
 
-Where is this project hosted.
-
-* [Link to hosting dashboard](#)
-* [Dev site](#)
-* [Staging site](#)
-* [Production site](#)
-
-### Deploy instructions
-
-* The dev site is automatically deployed from the `dev` branch.
-* The staging site is automatically deployed from the `staging` branch.
-* The production is deployed manually deployed from the `main` branch. Do this from the Altis Dashboard.
-
-Add the label `push to development` or `push to staging` to any pull request to automatically open a pull request from that branch against dev/staging easily.
-
-## Workflow
+# Workflow
 
 Summary of workflow.
 
-## Other Documentation
+# Other Documentation
 
-### Syncing data from production to staging
+## Syncing data from production to staging
 
 It is very important that whenever the data on the staging environment is synced with production, these steps are followed to ensure that no personal identifiable information is retained and production settings related to tracking and syncing of data are deleted.
 
@@ -101,4 +73,4 @@ wp option delete hm_gtm_id
 wp site list --field=url | xargs -n1 -I % wp elasticpress sync --setup --yes --url=%
 ```
 
-## Testing Instructions
+# Testing Instructions
